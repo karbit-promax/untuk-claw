@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#18181b" />
+    <meta
+      name="description"
+      content="Sebuah surat kecil dan doa untuk Clawdiya—7 Januari 2013—dari Reze."
+    />
+    <meta property="og:title" content="Untuk Claw — dari Reze" />
+    <meta
+      property="og:description"
+      content="Ada sesuatu yang dibuat khusus buat Claw."
+    />
+    <meta property="og:image" content="./assets/claw-portrait.webp" />
+    <meta property="og:type" content="website" />
+    <title>Untuk Claw — dari Reze</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Source+Serif+4:ital,wght@0,350;0,400;0,600;1,350;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="is-locked">
+    <a class="skip-link" href="#main-content">Lewati pembuka</a>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <span id="scrollProgress"></span>
+    </div>
+
+    <div class="ambient" aria-hidden="true">
+      <span class="ambient__orb ambient__orb--one"></span>
+      <span class="ambient__orb ambient__orb--two"></span>
+      <span class="ambient__grain"></span>
+    </div>
+
+    <section class="intro" id="intro" aria-labelledby="introTitle">
+      <div class="intro__topline">
+        <span>Pesan pribadi</span>
+        <span>07 · 01 · 2013</span>
+      </div>
+
+      <div class="intro__layout">
+        <div class="intro__portrait" aria-hidden="true">
+          <span class="portrait-card portrait-card--back"></span>
+          <span class="portrait-card portrait-card--middle"></span>
+          <figure class="portrait-card portrait-card--front">
+            <img
+              src="./assets/claw-portrait.webp"
+              width="720"
+              height="720"
+              alt=""
+              fetchpriority="high"
+            />
+            <figcaption>for Claw</figcaption>
+          </figure>
+          <svg class="intro__scribble" viewBox="0 0 96 78" fill="none">
+            <path d="M7 65C24 11 63 3 86 18C103 29 76 54 55 38C40 27 51 11 65 7" />
+          </svg>
+        </div>
+
+        <div class="intro__copy">
+          <p class="eyebrow">Untuk Clawdiya</p>
+          <h1 id="introTitle">Ada sesuatu<br />untuk <em>Claw.</em></h1>
+          <p class="intro__lead">
+            Nggak mewah, tapi dibuat pelan-pelan dan sepenuh hati.
+          </p>
+
+          <div class="intro__actions">
+            <button class="button button--primary" id="openExperience" type="button">
+              <span>Buka sekarang</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+            <button class="button button--quiet" id="notReady" type="button">
+              Pelan-pelan dulu
+            </button>
+          </div>
+
+          <p class="intro__reassurance" id="reassurance" aria-live="polite"></p>
+          <p class="intro__audio-note">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 18V5l10-2v13" />
+              <circle cx="6" cy="18" r="3" />
+              <circle cx="16" cy="16" r="3" />
+            </svg>
+            Paling pas dibuka dengan suara
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#hero" aria-label="Kembali ke bagian awal">
+        <span>untuk Claw</span>
+        <span class="brand__divider" aria-hidden="true"></span>
+        <span>07.01.2013</span>
+      </a>
+
+      <button
+        class="sound-toggle"
+        id="soundToggle"
+        type="button"
+        aria-label="Putar musik"
+        aria-pressed="false"
+      >
+        <span class="sound-toggle__bars" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+        <span id="soundLabel">Musik</span>
+      </button>
+    </header>
+
+    <main id="main-content" aria-hidden="true" inert>
+      <section class="hero" id="hero" tabindex="-1" aria-labelledby="heroTitle">
+        <div class="hero__index" aria-hidden="true">
+          <span>01</span>
+          <span>04</span>
+        </div>
+
+        <div class="hero__copy reveal">
+          <p class="eyebrow eyebrow--light">Sebuah surat kecil</p>
+          <h2 id="heroTitle">Hai,<br /><em>Claw.</em></h2>
+          <p class="hero__date">
+            Tujuh Januari 2013 — hari yang selalu layak dirayakan.
+          </p>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__halo" aria-hidden="true"></div>
+          <figure class="hero__photo">
+            <img
+              src="./assets/claw-hero.webp"
+              width="840"
+              height="840"
+              alt="Foto Claw dengan kostum cosplay"
+            />
+            <figcaption>
+              <span>Clawdiya</span>
+              <span>07 · 01 · 2013</span>
+            </figcaption>
+          </figure>
+          <span class="hero__note" aria-hidden="true">a little note for you</span>
+        </div>
+
+        <a class="scroll-cue" href="#prologue">
+          <span>Mulai cerita</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 5v14M6 13l6 6 6-6" />
+          </svg>
+        </a>
+      </section>
+
+      <section class="prologue section" id="prologue" aria-labelledby="prologueTitle">
+        <div class="section__number reveal" aria-hidden="true">02</div>
+        <div class="prologue__content">
+          <p class="eyebrow reveal">Sedikit cerita, banyak doa baik</p>
+          <h2 class="display-title reveal" id="prologueTitle">
+            Semoga hidup selalu memperlakukanmu dengan
+            <em>lembut.</em>
+          </h2>
+          <div class="prologue__grid">
+            <p class="prologue__lead reveal">
+              Ada orang yang nggak pernah aku temui langsung, tapi karyanya
+              berhasil bikin hari-hari biasa jadi lebih menyenangkan.
+            </p>
+            <p class="prologue__body reveal">
+              Terima kasih sudah bikin konten-konten yang seru dan bikin banyak
+              orang senyum—termasuk aku. Dari video-video kecil yang lewat di
+              FYP, sampai akhirnya jadi sesuatu yang aku tungguin.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="portrait-break" aria-label="Potret dan pesan singkat">
+        <div class="portrait-break__marquee" aria-hidden="true">
+          <span>for claw · for claw · for claw · for claw ·&nbsp;</span>
+          <span>for claw · for claw · for claw · for claw ·&nbsp;</span>
+        </div>
+        <div class="portrait-break__layout">
+          <figure class="portrait-break__photo reveal">
+            <img
+              src="./assets/claw-cosplay.webp"
+              width="760"
+              height="760"
+              loading="lazy"
+              alt="Foto Claw dengan cosplay wig biru"
+            />
+            <span class="portrait-break__tape" aria-hidden="true"></span>
+          </figure>
+          <blockquote class="reveal">
+            <svg viewBox="0 0 56 42" aria-hidden="true">
+              <path d="M2 42V26C2 8 10 0 27 0v9c-8 1-12 5-13 12h11v21H2Zm29 0V26C31 8 39 0 56 0v9c-8 1-12 5-13 12h11v21H31Z" />
+            </svg>
+            <p>
+              “Kreator yang karyanya bikin hari-hari biasa jadi lebih seru.”
+            </p>
+            <cite>— dari Reze, salah satu yang mendoakanmu</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="wishes section" aria-labelledby="wishesTitle">
+        <div class="section__heading">
+          <div>
+            <p class="eyebrow reveal">Tiga hal yang aku doakan</p>
+            <h2 class="display-title reveal" id="wishesTitle">
+              Lebih banyak <em>yang baik.</em>
+            </h2>
+          </div>
+          <p class="section__aside reveal">
+            Semoga doa-doa ini ikut menemani langkahmu, kapan pun kamu
+            membacanya.
+          </p>
+        </div>
+
+        <div class="wishes__grid">
+          <article class="wish-card reveal">
+            <div class="wish-card__top">
+              <span>01</span>
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 27S5 21 5 12.5A6.5 6.5 0 0 1 16 7.8a6.5 6.5 0 0 1 11 4.7C27 21 16 27 16 27Z" />
+              </svg>
+            </div>
+            <h3>Bahagia</h3>
+            <p>
+              Semoga senyummu selalu terjaga dan ada banyak alasan baru untuk
+              tertawa.
+            </p>
+          </article>
+
+          <article class="wish-card wish-card--accent reveal">
+            <div class="wish-card__top">
+              <span>02</span>
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 3v26M3 16h26M7 7l18 18M25 7 7 25" />
+              </svg>
+            </div>
+            <h3>Bertumbuh</h3>
+            <p>
+              Semoga semua hal yang lagi kamu usahakan pelan-pelan menemukan
+              jalannya.
+            </p>
+          </article>
+
+          <article class="wish-card reveal">
+            <div class="wish-card__top">
+              <span>03</span>
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 4c2.5 6.4 5.6 9.5 12 12-6.4 2.5-9.5 5.6-12 12-2.5-6.4-5.6-9.5-12-12 6.4-2.5 9.5-5.6 12-12Z" />
+              </svg>
+            </div>
+            <h3>Dikelilingi yang baik</h3>
+            <p>
+              Semoga kamu selalu bertemu orang-orang tulus dan hal-hal yang
+              membuat hati tenang.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="letter-section" id="letter" aria-labelledby="letterTitle">
+        <div class="letter-section__intro reveal">
+          <p class="eyebrow eyebrow--light">03 — sepucuk surat</p>
+          <h2 id="letterTitle">Untuk Claw,<br /><em>dengan tulus.</em></h2>
+          <p>
+            Kalau sudah siap, baca pelan-pelan. Nggak perlu buru-buru sampai
+            halaman terakhir.
+          </p>
+        </div>
+
+        <article class="letter reveal">
+          <div class="letter__meta">
+            <span>Ditulis untuk</span>
+            <strong>Clawdiya</strong>
+            <span>7 Januari 2013</span>
+          </div>
+
+          <div class="letter__body">
+            <p class="letter__salutation">Hai, Claw.</p>
+
+            <p>
+              Jujur, aku nggak inget persisnya kapan kamu pertama kali muncul di
+              FYP-ku. Tapi sejak sering lihat konten-konten kamu, pelan-pelan
+              aku jadi suka dan mulai nungguin video terbaru kamu.
+            </p>
+
+            <p class="letter__highlight">Makasih ya, sudah bikin banyak orang senyum.</p>
+
+            <p>
+              Mungkin buat kamu aku cuma salah satu dari banyak orang yang
+              nonton, dan kamu memang nggak kenal aku. Tapi buat aku,
+              konten-konten kamu itu jadi hal kecil yang menyenangkan—kadang
+              hal sederhana yang kamu lakuin aja bisa bikin aku ikut senyum
+              sendiri. Hehe.
+            </p>
+
+            <p>
+              Aku suka cara kamu tetap jadi diri sendiri dan ngerjain hal-hal
+              yang kamu suka. Itu bikin aku ikut semangat buat ngelakuin
+              hal-hal baik di hidup aku juga.
+            </p>
+
+            <aside class="letter__pullquote">
+              Semoga senyum Claw selalu terjaga, dan semoga hidup selalu
+              memperlakukan Claw dengan lembut.
+            </aside>
+
+            <p>
+              Aku nggak tahu kapan atau apakah suatu hari nanti bisa ketemu
+              kamu langsung. Tapi kalau kesempatan itu datang, aku harap bisa
+              nyapa kamu dan foto bareng—tanpa bikin risih, janji. Wkwk.
+            </p>
+
+            <p>
+              Untuk sekarang, aku cuma mau bilang terima kasih karena sudah
+              bikin banyak orang seneng lewat karya-karyamu. Termasuk aku.
+            </p>
+
+            <p>
+              Aku selalu berharap semoga Claw dikelilingi orang-orang baik,
+              dipertemukan dengan hal-hal baik, dan dijauhkan dari segala hal
+              yang bikin kamu sedih atau capek.
+            </p>
+
+            <p>
+              Jangan terlalu keras sama diri sendiri ya. Kalau lagi capek,
+              istirahat. Kalau lagi sedih, pelan-pelan aja. Nggak harus selalu
+              kuat, kok.
+            </p>
+
+            <p class="letter__highlight">Keep doing what makes you happy, Claw.</p>
+
+            <p>
+              Aku nggak tau sejauh apa langkah kita masing-masing nanti. Tapi
+              satu hal yang pasti: aku selalu mendoakan yang terbaik buat kamu.
+            </p>
+
+            <p>
+              Makasih untuk semua cerita, tawa, dan video-video yang pernah
+              bikin hariku lebih rame.
+            </p>
+
+            <p>
+              Kalau suatu saat nanti Claw ngerasa nggak ada yang peduli, ingat
+              ya: ada orang-orang—termasuk aku—yang beneran seneng lihat kamu
+              baik-baik aja.
+            </p>
+
+            <p>
+              Jadi kalau suatu hari Claw capek atau cuma butuh tempat buat
+              cerita, semoga selalu ada orang-orang baik di sekitar kamu yang
+              siap dengerin.
+            </p>
+
+            <p>
+              Sekali lagi, makasih ya. Semoga hari-hari kamu dipenuhi hal-hal
+              baik dan orang-orang yang tulus.
+            </p>
+
+            <p class="letter__highlight">Take care, Claw! ♡</p>
+
+            <p>
+              Selamat ulang tahun, Claw. Semoga kapan pun kamu baca surat ini,
+              kamu bisa ikut senyum. Hehe.
+            </p>
+          </div>
+
+          <footer class="letter__signature">
+            <span>dengan sepenuh hati,</span>
+            <strong>Reze</strong>
+          </footer>
+
+          <div class="letter__stamp" aria-hidden="true">
+            <span>07</span>
+            <span>JAN</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="closing" aria-labelledby="closingTitle">
+        <div class="closing__index" aria-hidden="true">04</div>
+        <div class="closing__content reveal">
+          <p class="eyebrow eyebrow--light">Satu kalimat terakhir</p>
+          <h2 id="closingTitle">
+            Semoga harimu selalu dipenuhi <em>kebahagiaan.</em>
+          </h2>
+          <p>Selamat ulang tahun, Claw — dari Reze.</p>
+          <a class="button button--light" href="#hero">
+            <span>Baca dari awal</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7" />
+            </svg>
+          </a>
+        </div>
+        <div class="closing__date" aria-hidden="true">07 · 01 · 2013</div>
+      </section>
+    </main>
+
+    <audio id="bgMusic" loop preload="none">
+      <source src="./assets/music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <noscript>
+      <div class="noscript">
+        Aktifkan JavaScript untuk membuka pengalaman ini. Suratnya tetap dibuat
+        khusus untuk Claw, dari Reze.
+      </div>
+    </noscript>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
