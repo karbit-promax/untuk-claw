@@ -623,6 +623,10 @@ main[aria-hidden="true"] {
   font-weight: 500;
 }
 
+.hero__copy h2 .hero__age {
+  color: var(--color-accent);
+}
+
 .hero__date {
   margin: 2rem 0 0;
   color: rgba(255, 255, 255, 0.74);
